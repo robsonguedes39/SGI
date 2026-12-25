@@ -2,6 +2,14 @@
 
 Câmara Municipal de Assis Chateaubriand — CNPJ 77.878.320/0001-73
 
+> [!WARNING]
+> **Versão para Windows (.NET) aposentada em 25/12/2026.**
+> A Câmara Municipal de Assis Chateaubriand substituiu este programa por uma
+> versão web, que não faz parte deste repositório. Não haverá novas versões,
+> correções nem atualizações do leiaute do TCE-PR aqui. O pacote continua
+> disponível **como está**, para consulta e para quem já o utiliza; não é
+> recomendado para instalações novas.
+
 Sistema de cadastro de intervenções (obras públicas) e geração da remessa
 mensal **SIM-AM Obras** enviada ao TCE-PR (Tribunal de Contas do Estado do
 Paraná). Este repositório traz apenas o **instalador pronto** e as
@@ -41,7 +49,7 @@ repositório; baixe o arquivo e abra no navegador.
   (escolha "Desktop Runtime", x64) caso o Windows Update ainda não o
   tenha instalado.
 
-## Como instalar
+## Como instalar (versão aposentada)
 
 Este é um pacote **standalone** (pasta zipada, sem instalador nem
 ClickOnce) — não faz nenhum contato com servidor da Câmara, nem para
@@ -56,8 +64,7 @@ instalar nem para atualizar.
    banco de dados** (host, porta, nome da base, usuário e senha). Esses
    dados ficam guardados **somente naquela estação**, criptografados.
 
-Para atualizar, baixe a versão nova e substitua a pasta inteira — não há
-atualização automática.
+A versão publicada aqui é a última; não haverá outra.
 
 ## Como preparar o banco de dados
 
@@ -72,5 +79,7 @@ Chateaubriand. Uso, cópia e adaptação livres para qualquer finalidade
 **não comercial**; venda ou uso comercial por terceiros não é permitido.
 
 ## Suporte
+
+A versão para Windows não tem mais suporte. Contato institucional:
 
 Câmara Municipal de Assis Chateaubriand — https://camarassis.pr.gov.br
